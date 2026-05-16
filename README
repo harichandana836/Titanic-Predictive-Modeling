@@ -1,0 +1,29 @@
+# Predictive Modeling Using Machine Learning
+
+## Objective
+Build a machine learning model to predict Titanic passenger survival.
+
+## Technologies Used
+- Python
+- Pandas
+- Scikit-learn
+- Matplotlib
+- Seaborn
+
+## Machine Learning Algorithm
+- Decision Tree Classifier
+
+## Tasks Performed
+- Data preprocessing
+- Feature encoding
+- Train-test split
+- Model training
+- Prediction and evaluation
+
+## Model Evaluation
+- Accuracy Score
+- Confusion Matrix
+- Classification Report
+
+## Outcome
+Learned supervised learning and model evaluation techniques.
